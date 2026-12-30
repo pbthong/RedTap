@@ -14,7 +14,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.10.2'
-      - run: unzip -o RedTap-fixed.zip
+      - run: unzip -o RedTap-headshot.zip
       - run: gradle -p RedTap assembleDebug
       - uses: actions/upload-artifact@v4
         with:
