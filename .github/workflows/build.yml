@@ -14,9 +14,9 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.10.2'
-      - run: unzip -o RedTap-headshot.zip
+      - run: unzip -o RedTap-1.0.zip
       - run: gradle -p RedTap assembleDebug
       - uses: actions/upload-artifact@v4
         with:
           name: RedTap-apk
-          path: RedTap/app/build/outputs/apk/debug/app-debug.apk
+          path: RedTap/app/build/outputs/apk/debug/RedTap1.0.apk
